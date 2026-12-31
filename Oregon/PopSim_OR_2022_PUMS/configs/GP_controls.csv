@@ -16,7 +16,7 @@ hh_size_3,BG,households,1000,HHS3,households.NP==3
 hh_size_4,BG,households,1000,HHS4,households.NP==4
 hh_size_5,BG,households,1000,HHS5,households.NP==5
 hh_size_6,BG,households,1000,HHS6,households.NP==6
-hh_size_7,BG,households,1000,HHS7,households.NP>7
+hh_size_7,BG,households,1000,HHS7,households.NP>=7
 hh_inc_1,BG,households,1000,HHINC1,(households.HHINCADJ > -999999999) & (households.HHINCADJ < 15000)
 hh_inc_2,BG,households,1000,HHINC2,(households.HHINCADJ >=15000) & (households.HHINCADJ < 25000)
 hh_inc_3,BG,households,1000,HHINC3,(households.HHINCADJ >= 25000) & (households.HHINCADJ < 35000)
